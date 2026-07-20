@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Secrets and local environment — NEVER commit .env (real folder ID / quota project).
+# .env.example is the tracked template and is intentionally NOT ignored.
+.env
+.env.local
+.env.*.local
+
+# Generated output — sops.md, manifest.md, coverage.md are produced by `npm run sync`.
+out/
+
+# Service-account keys must never exist in this project (ADC only), but ignore
+# them defensively so an accidental one can never be committed.
+*.json.key
+service-account*.json
+gcloud-*.json
+
+# OAuth client config holds a client_secret. Same rule: never commit it.
+oauth-client.json
+client_secret*.json
+
+# Logs and diagnostics
+*.log
+npm-debug.log*
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/
